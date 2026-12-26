@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf8f3;
+    color: #101c35;
+  }
+
+  body {
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    background-color: #faf8f3;
+    color: #101c35;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-playfair), Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #4bb8b5;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-editorial {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-navy px-6 py-3 text-sm font-medium tracking-wide text-white transition-all duration-200 hover:bg-navy-light focus-visible:outline-turquoise disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-semibold tracking-wide text-navy-deep transition-all duration-200 hover:bg-gold-light focus-visible:outline-turquoise disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-navy/25 bg-transparent px-6 py-3 text-sm font-medium tracking-wide text-navy transition-all duration-200 hover:border-navy hover:bg-navy/5 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .input-luxury {
+    @apply w-full rounded-xl border border-navy/15 bg-white px-4 py-3 text-sm text-navy placeholder:text-slate-400 transition-colors focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/25;
+  }
+
+  .label-luxury {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy/80;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.22em] text-gold-dark;
+  }
+}
